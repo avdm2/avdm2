@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Artem</h1>
-<h3 align="center">HSE SE '25</h3>
-<h3 align="center">Junior Backend Java Developer @ Sber</h3>
+<h3 align="center">Backend Java Developer @ Sber</h3>
+<h3 align="center">HSE SE '25 & MIPT IT MGMT '27</h3>
 
-- 🌱 I’m currently learning: **Java, Python and Go**
+- 🌱 I’m currently learning: **Agentic coding, AI workflows & System Design**
 
 - 👨‍💻 All of my projects will be available at: [https://github.com/avdm2?tab=repositories](https://github.com/avdm2?tab=repositories)
 
-- 📫 How to reach me: **avdmitriev_2@edu.hse.ru** / **https://t.me/avdm2**
+- 📫 How to reach me: **artemdmitriev000@gmail.com** / **https://t.me/avdm2**
 
 | Languages | Frameworks | Databases | Technologies |
 | :---: | :---: | :---: | :---: |
